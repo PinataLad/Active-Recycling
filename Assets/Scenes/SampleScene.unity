@@ -2476,7 +2476,7 @@ MonoBehaviour:
   - {fileID: 7814816243395728516, guid: c6c2690572d7b0a4a82ce9b1b9ee9fe1, type: 3}
   - {fileID: 2898428953030045035, guid: 8b50e6ccf7a8bf44087fc4728bb78da6, type: 3}
   - {fileID: 6084694515155012757, guid: 386e9a9a417568e42a843beec7483f79, type: 3}
-  baseSpawnInterval: 2
+  baseSpawnInterval: 1.9
   minimumInterval: 0.4
   dropperNumber: 2
 --- !u!212 &410661918
@@ -8960,7 +8960,7 @@ MonoBehaviour:
   - {fileID: 7814816243395728516, guid: c6c2690572d7b0a4a82ce9b1b9ee9fe1, type: 3}
   - {fileID: 2898428953030045035, guid: 8b50e6ccf7a8bf44087fc4728bb78da6, type: 3}
   - {fileID: 6084694515155012757, guid: 386e9a9a417568e42a843beec7483f79, type: 3}
-  baseSpawnInterval: 2
+  baseSpawnInterval: 1.9
   minimumInterval: 0.4
   dropperNumber: 1
 --- !u!1 &1806233429
@@ -9006,8 +9006,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 7fe0127496ce999468620f843f4b41cd, type: 2}
   - {fileID: 11400000, guid: 61017b679d503c244bf61171f5697c8d, type: 2}
   - {fileID: 11400000, guid: ec496f3321ed1e241b964e94f7b1e676, type: 2}
-  starRequirement: 5000
-  multiplierPerStar: 0.1
+  starRequirement: 100000
+  multiplierPerStar: 0.5
   autoSaveInterval: 30
 --- !u!4 &1806233431
 Transform:

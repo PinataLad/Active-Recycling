@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Cash Multiplier +
   icon: {fileID: 0}
   effect: 2
-  effectAmount: 0.1
+  effectAmount: 0.15
   baseCost: 30
   costGrowth: 1.5
   maxLevel: 0

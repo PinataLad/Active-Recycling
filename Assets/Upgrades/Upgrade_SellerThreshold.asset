@@ -17,6 +17,6 @@ MonoBehaviour:
   effect: 3
   effectAmount: 3
   baseCost: 20
-  costGrowth: 1.2
+  costGrowth: 1.1
   maxLevel: 0
   requires: {fileID: 0}

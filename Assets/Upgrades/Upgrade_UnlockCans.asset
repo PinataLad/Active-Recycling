@@ -16,7 +16,7 @@ MonoBehaviour:
   icon: {fileID: 0}
   effect: 8
   effectAmount: 1
-  baseCost: 150
+  baseCost: 100
   costGrowth: 1
   maxLevel: 1
   requires: {fileID: 0}

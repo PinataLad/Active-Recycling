@@ -15,8 +15,8 @@ MonoBehaviour:
   displayName: Can Value +
   icon: {fileID: 0}
   effect: 6
-  effectAmount: 2
-  baseCost: 250
-  costGrowth: 2
+  effectAmount: 3
+  baseCost: 150
+  costGrowth: 1.5
   maxLevel: 0
   requires: {fileID: 11400000, guid: ec496f3321ed1e241b964e94f7b1e676, type: 2}
